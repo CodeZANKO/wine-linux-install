@@ -3,9 +3,7 @@
 ````markdown
 # Wine Installation on Linux
 
-[![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Platform](https://img.shields.io/badge/Platform-Linux-green.svg)]
-[![Status](https://img.shields.io/badge/Status-Active-brightgreen.svg)]
+
 
 This guide explains how to install **Wine** on Linux to run Windows applications.
 
